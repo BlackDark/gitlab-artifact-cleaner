@@ -1,7 +1,7 @@
 [tools]
 actionlint = "1.7.12"
 python = "3.15.2"
-uv = "0.13.8"
+uv = "0.13.10"
 
 [tasks.check]
 description = "Install requirements, Ruff, and isort checks"
